@@ -1,0 +1,26 @@
+{
+  "name": "pdf-permissions-audit",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI to inspect PDF /Encrypt dictionaries, algorithm version (/V, /R, /Length), and decoded 32-bit /P permission flags (print, copy, modify, annotate, fill forms).",
+  "main": "index.js",
+  "bin": {
+    "pdf-permissions-audit": "./index.js"
+  },
+  "scripts": {
+    "test": "node --test index.test.js"
+  },
+  "keywords": [
+    "unlock-pdf",
+    "pdf-permissions",
+    "pdf-encryption",
+    "security-audit",
+    "cli",
+    "zero-dependency"
+  ],
+  "author": "PDFFields",
+  "license": "MIT",
+  "homepage": "https://www.pdffields.com/unlock-pdf",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
